@@ -45,3 +45,11 @@ This repository is listed under GitNexus **group(s): dev, redi** (see `~/.gitnex
 | Index, status, clean, wiki CLI commands | `.claude/skills/gitnexus/gitnexus-cli/SKILL.md` |
 
 <!-- gitnexus:end -->
+
+## Azure-stored content: user approval required
+Before any change that creates, uploads, moves, overwrites or deletes content stored in Azure (Storage blobs, file shares, tables and
+queues; Key Vault secrets; Container Registry images; Log Analytics or App Insights data and retention), and before adding code, config
+or infrastructure that makes an app store new content in Azure or raises its storage transaction rate, get explicit approval from Sean
+for that specific change. A Judge verdict does not replace this approval. Read-only inspection needs no approval. While waiting, continue
+other work (ask via agentmux `request_decision` or the session). Reason: in Dec 2026, lock polling on an Azure Files share cost about
+AUD 750 a month above the NFP credit.
